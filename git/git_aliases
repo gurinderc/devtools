@@ -1,0 +1,47 @@
+# Git status
+alias gs='git status -sb'
+
+# Log - last 20 commits, with date/time
+alias gl='git log --pretty=format:"%C(yellow)%h%Creset %C(green)%ad%Creset %s %C(blue)(%an)%Creset" --date=format:"%d-%m-%Y %H:%M" -n 20'
+
+# Log - graphical history
+alias glg='git log --graph --oneline --decorate -n 20'
+
+# Log - all branches
+alias gla='git log --all --graph --oneline --decorate -n 30'
+
+# Diff
+alias gd='git diff'
+alias gds='git diff --staged'
+
+# Branches
+alias gb='git branch'
+alias gba='git branch -a'
+alias gco='git checkout'
+alias gsw='git switch'
+
+# Add and commit
+alias ga='git add'
+alias gaa='git add -A'
+alias gc='git commit'
+alias gcm='git commit -m'
+
+# Push and pull
+alias gp='git push'
+alias gpl='git pull'
+alias gpf='git push --force-with-lease'
+
+# Stash
+alias gst='git stash'
+alias gstp='git stash pop'
+alias gstl='git stash list'
+
+# Undo / cleanup
+alias gunstage='git restore --staged'
+alias gundo='git reset --soft HEAD~1'
+
+# Remote
+alias gr='git remote -v'
+
+# Clean working directory (destructive!)
+alias gclean='git clean -fd'
